@@ -6,7 +6,6 @@ import com.qa.ecommerce.pageobj.android.FormPage;
 import com.qa.ecommerce.pageobj.android.ProductListPage;
 import com.qa.ecommerce.util.AndroidActions;
 import io.appium.java_client.AppiumBy;
-import io.appium.java_client.android.AndroidDriver;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
@@ -52,15 +51,15 @@ public class ECommerce extends BaseTest {
         for (int i = 0; i < productList; i++) {
             //String getProductNameText = productNameList.getProductName().get(i).getText();
             if (getProductNameText.get(i).getText().equalsIgnoreCase("Air Jordan 4 Retro")) {
-                productNameList.clickOnAddToCartIcon();
+                productNameList.clickOnAddToCartText();
                 break;
             }
         }
-        productNameList.clickOnAddToCartIcon();
+        productNameList.clickOnTheCartIcon();
         CartListPage cartListPage = new CartListPage(driver);
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-        wait.until(ExpectedConditions.textToBePresentInElementLocated(By.id(cartListPage.getTitleOfCartPage()), "Cart"));
+        wait.until(ExpectedConditions.refreshed(ExpectedConditions.visibilityOfElementLocated(AppiumBy.id(cartListPage.getTitleOfCartPage()))));
         WebElement cartProductElement = wait.until(ExpectedConditions.visibilityOfElementLocated(AppiumBy.id(cartListPage.getProductNameOnCartList())));
-        Assert.assertEquals(cartProductElement, "PG 3");
+        Assert.assertEquals(cartProductElement, "Air Jordan 4 Retro");
     }
 }

@@ -5,9 +5,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="9f90f43c-c546-4ca2-a1f4-e628568333d0" name="Changes" comment="Added pom and apk file">
-      <change afterPath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/pageobj/android/CartListPage.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/appium_server_log.txt" beforeDir="false" afterPath="$PROJECT_DIR$/appium_server_log.txt" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/base/BaseTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/base/BaseTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/pageobj/android/CartListPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/pageobj/android/CartListPage.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/pageobj/android/FormPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/pageobj/android/FormPage.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/pageobj/android/ProductListPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/pageobj/android/ProductListPage.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/testcases/ECommerce.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/testcases/ECommerce.java" afterDir="false" />
     </list>
@@ -38,6 +41,72 @@
     &quot;accountId&quot;: &quot;0c7345d9-9888-4863-a435-a532d7c54a50&quot;
   }
 }</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/src/test/java/com/qa/ecommerce/base/BaseTest.java" root0="SKIP_HIGHLIGHTING" />
+    <setting file="jar://$MAVEN_REPOSITORY$/org/testng/testng/7.12.0/testng-7.12.0-sources.jar!/org/testng/internal/invokers/TestInvoker.java" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.000000002124838" />
+      <entry key="S2" value="1.0067894009408478" />
+      <entry key="S5" value="1.135747739252459" />
+      <entry key="S10" value="1.3687481331924933" />
+      <entry key="S30" value="2.1384151478567" />
+      <entry key="S60" value="4.448491980526324" />
+      <entry key="M2" value="8.492991551570727" />
+      <entry key="M5" value="13.829762005397543" />
+      <entry key="M10" value="17.265415042455814" />
+      <entry key="M15" value="19.57377348742254" />
+      <entry key="M30" value="24.269982542028924" />
+      <entry key="H1" value="28.71822885346071" />
+      <entry key="H2" value="31.899724358674796" />
+      <entry key="H4" value="33.81833835228993" />
+      <entry key="D1" value="35.61650338407274" />
+      <entry key="W1" value="35.944705109923675" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.786930248639474E-35" />
+      <entry key="MS500" value="1.1231079982576466E-7" />
+      <entry key="S2" value="0.018306502532552286" />
+      <entry key="S5" value="0.20185622729824573" />
+      <entry key="S10" value="0.4492841275832542" />
+      <entry key="S30" value="0.7659106677151181" />
+      <entry key="S60" value="0.8791009414497643" />
+      <entry key="M2" value="1.0242416450579384" />
+      <entry key="M5" value="1.5511725781605277" />
+      <entry key="M10" value="2.1423534217844544" />
+      <entry key="M15" value="2.585826402639703" />
+      <entry key="M30" value="3.527962877788873" />
+      <entry key="H1" value="4.45048654669269" />
+      <entry key="H2" value="5.12253495665007" />
+      <entry key="H4" value="5.531698849896117" />
+      <entry key="D1" value="5.917463362462102" />
+      <entry key="W1" value="5.988093855586658" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.7169776240079136" />
+      <entry key="MS500" value="0.9356235000706035" />
+      <entry key="S2" value="0.9928088854073062" />
+      <entry key="S5" value="1.2199890805744655" />
+      <entry key="S10" value="1.6667217541617654" />
+      <entry key="S30" value="2.8054234312791575" />
+      <entry key="S60" value="5.2641979481981735" />
+      <entry key="M2" value="9.476440575730974" />
+      <entry key="M5" value="15.356582834073029" />
+      <entry key="M10" value="19.390777639030425" />
+      <entry key="M15" value="22.14533975459169" />
+      <entry key="M30" value="27.787463369700816" />
+      <entry key="H1" value="33.16181560776189" />
+      <entry key="H2" value="37.01820880153462" />
+      <entry key="H4" value="39.347830051953" />
+      <entry key="D1" value="41.53357041479231" />
+      <entry key="W1" value="41.93274160353005" />
+    </decayedShown>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 0,
   &quot;fromUser&quot;: false
@@ -47,28 +116,36 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
-    "TestNG.ECommerce.SearchProductList_TC3.executor": "Run",
-    "TestNG.ECommerce.executor": "Run",
-    "TestNG.ECommerce.fillForm_TC1.executor": "Run",
-    "TestNG.ECommerce.toastMessage_TC2.executor": "Run",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "E:/Study_Selenium_Pawan/Appium/Ecommerce_App/src/test/java/com/qa/ecommerce/resource",
-    "nodejs_package_manager_path": "npm",
-    "onboarding.tips.debug.path": "E:/Study_Selenium_Pawan/Appium/Ecommerce_App/src/main/java/org/example/Main.java"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;TestNG.ECommerce.SearchProductList_TC3.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.ECommerce.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.ECommerce.fillForm_TC1.executor&quot;: &quot;Run&quot;,
+    &quot;TestNG.ECommerce.toastMessage_TC2.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;F:/SelfStudy/Learn Appium/E-commerce_App&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;onboarding.tips.debug.path&quot;: &quot;E:/Study_Selenium_Pawan/Appium/Ecommerce_App/src/main/java/org/example/Main.java&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="E:\Study_Selenium_Pawan\Appium\Ecommerce_App\src\test\java\com\qa\ecommerce\resource" />
@@ -132,16 +209,15 @@
     <recent_temporary>
       <list>
         <item itemvalue="TestNG.ECommerce.SearchProductList_TC3" />
-        <item itemvalue="TestNG.ECommerce.fillForm_TC1" />
         <item itemvalue="TestNG.ECommerce.toastMessage_TC2" />
+        <item itemvalue="TestNG.ECommerce.fillForm_TC1" />
       </list>
     </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-jdk-30f59d01ecdd-37e91769500f-intellij.indexing.shared.core-IU-261.25134.95" />
-        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-IU-261.25134.95" />
+        <option value="bundled-jdk-30f59d01ecdd-20b81b3600b3-intellij.indexing.shared.core-IU-263.8311.190" />
       </set>
     </attachedChunks>
   </component>
@@ -152,6 +228,10 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1780197658065</updated>
+      <workItem from="1783215454230" duration="240000" />
+      <workItem from="1783215761458" duration="2397000" />
+      <workItem from="1783691800929" duration="39000" />
+      <workItem from="1790134123889" duration="11000" />
     </task>
     <task id="LOCAL-00001" summary="Added pom and apk file">
       <option name="closed" value="true" />
@@ -175,6 +255,15 @@
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
   </component>
+  <component name="UnknownFeatures">
+    <option featureType="dependencySupport" implementationName="java:junit:junit" />
+    <option featureType="dependencySupport" implementationName="executable:docker" />
+    <option featureType="dependencySupport" implementationName="java:org.testng:testng" />
+    <option featureType="dependencySupport" implementationName="java:io.reactivex.rxjava3:rxjava" />
+    <option featureType="dependencySupport" implementationName="executable:kubectl" />
+    <option featureType="dependencySupport" implementationName="java:org.freemarker:freemarker" />
+    <option featureType="dependencySupport" implementationName="java:org.projectlombok:lombok" />
+  </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Added pom and apk file" />
     <option name="LAST_COMMIT_MESSAGE" value="Added pom and apk file" />
@@ -189,23 +278,13 @@
         </line-breakpoint>
         <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/src/test/java/com/qa/ecommerce/testcases/ECommerce.java</url>
-          <line>61</line>
+          <line>60</line>
           <option name="timeStamp" value="2" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/src/test/java/com/qa/ecommerce/pageobj/android/FormPage.java</url>
-          <line>43</line>
+          <line>38</line>
           <option name="timeStamp" value="4" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/test/java/com/qa/ecommerce/testcases/ECommerce.java</url>
-          <line>58</line>
-          <option name="timeStamp" value="5" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/test/java/com/qa/ecommerce/testcases/ECommerce.java</url>
-          <line>53</line>
-          <option name="timeStamp" value="15" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>

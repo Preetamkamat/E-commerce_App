@@ -27,6 +27,7 @@ public class BaseTest {
     public AndroidDriver driver;
     public WebDriverWait wait;
 
+    
     @BeforeMethod
     public void configureAppium() throws InterruptedException {
     /* AppiumDriverLocalService service = new AppiumServiceBuilder()

@@ -1,0 +1,14 @@
+2026-12-06 14:43:31:348 [Appium] Welcome to Appium v3.9.0
+2026-12-06 14:43:31:350 [Appium] Non-default server args:
+2026-12-06 14:43:31:351 [Appium] { address: '127.0.0.1',
+  allowInsecure: [ 'adb_shell' ],
+  relaxedSecurityEnabled: true }
+2026-12-06 14:43:31:351 [Appium] Enabling relaxed security. All insecure features will be enabled unless explicitly disabled by --deny-insecure
+2026-12-06 14:43:31:351 [Appium] The autodetected Appium home path: C:\Users\Preetam Kamat\.appium
+2026-12-06 14:43:31:355 [Appium] Attempting to load driver uiautomator2...
+2026-12-06 14:43:31:356 [Appium] Requiring driver at C:\Users\Preetam Kamat\.appium\node_modules\appium-uiautomator2-driver\build\index.js
+2026-12-06 14:43:32:044 [Appium] AndroidUiautomator2Driver has been successfully loaded in 0.689s
+2026-12-06 14:43:32:057 [Appium] Appium REST http interface listener started on http://127.0.0.1:4723
+2026-12-06 14:43:32:057 [Appium] Available drivers:
+2026-12-06 14:43:32:057 [Appium]   - uiautomator2@5.0.7 (automationName 'UiAutomator2')
+2026-12-06 14:43:32:057 [Appium] No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
