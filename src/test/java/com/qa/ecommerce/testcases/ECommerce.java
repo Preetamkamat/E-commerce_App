@@ -58,8 +58,7 @@ public class ECommerce extends BaseTest {
         productNameList.clickOnTheCartIcon();
         CartListPage cartListPage = new CartListPage(driver);
         WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
-        wait.until(ExpectedConditions.refreshed(ExpectedConditions.visibilityOfElementLocated(AppiumBy.id(cartListPage.getTitleOfCartPage()))));
-        WebElement cartProductElement = wait.until(ExpectedConditions.visibilityOfElementLocated(AppiumBy.id(cartListPage.getProductNameOnCartList())));
-        Assert.assertEquals(cartProductElement, "Air Jordan 4 Retro");
+        wait.until(ExpectedConditions.refreshed(ExpectedConditions.textToBe(cartListPage.toolbarTitleLocator,"Cart")));
+        wait.until(ExpectedConditions.textToBe(cartListPage.productNameLocator,"Air Jordan 4 Retro" ));
     }
 }

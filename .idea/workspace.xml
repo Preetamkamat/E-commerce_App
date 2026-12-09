@@ -7,11 +7,7 @@
     <list default="true" id="9f90f43c-c546-4ca2-a1f4-e628568333d0" name="Changes" comment="Added pom and apk file">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/appium_server_log.txt" beforeDir="false" afterPath="$PROJECT_DIR$/appium_server_log.txt" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/base/BaseTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/base/BaseTest.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/pageobj/android/CartListPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/pageobj/android/CartListPage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/pageobj/android/FormPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/pageobj/android/FormPage.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/pageobj/android/ProductListPage.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/pageobj/android/ProductListPage.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/testcases/ECommerce.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/qa/ecommerce/testcases/ECommerce.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -47,61 +43,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.000000002124838" />
-      <entry key="S2" value="1.0067894009408478" />
-      <entry key="S5" value="1.135747739252459" />
-      <entry key="S10" value="1.3687481331924933" />
-      <entry key="S30" value="2.1384151478567" />
-      <entry key="S60" value="4.448491980526324" />
-      <entry key="M2" value="8.492991551570727" />
-      <entry key="M5" value="13.829762005397543" />
-      <entry key="M10" value="17.265415042455814" />
-      <entry key="M15" value="19.57377348742254" />
-      <entry key="M30" value="24.269982542028924" />
-      <entry key="H1" value="28.71822885346071" />
-      <entry key="H2" value="31.899724358674796" />
-      <entry key="H4" value="33.81833835228993" />
-      <entry key="D1" value="35.61650338407274" />
-      <entry key="W1" value="35.944705109923675" />
+      <entry key="MS100" value="3.7905786184730424E-22" />
+      <entry key="MS500" value="5.196861009261951E-5" />
+      <entry key="S2" value="0.08506037161264011" />
+      <entry key="S5" value="0.4114166639568025" />
+      <entry key="S10" value="0.9312970474391478" />
+      <entry key="S30" value="5.655438005362581" />
+      <entry key="S60" value="19.031966664562518" />
+      <entry key="M2" value="42.70100700399917" />
+      <entry key="M5" value="76.91592001441532" />
+      <entry key="M10" value="96.56501420935065" />
+      <entry key="M15" value="105.39301908940728" />
+      <entry key="M30" value="117.37450327162479" />
+      <entry key="H1" value="125.94776188456495" />
+      <entry key="H2" value="131.40598728323718" />
+      <entry key="H4" value="134.53954730395574" />
+      <entry key="D1" value="137.3984494992549" />
+      <entry key="W1" value="137.91342701495236" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.786930248639474E-35" />
-      <entry key="MS500" value="1.1231079982576466E-7" />
-      <entry key="S2" value="0.018306502532552286" />
-      <entry key="S5" value="0.20185622729824573" />
-      <entry key="S10" value="0.4492841275832542" />
-      <entry key="S30" value="0.7659106677151181" />
-      <entry key="S60" value="0.8791009414497643" />
-      <entry key="M2" value="1.0242416450579384" />
-      <entry key="M5" value="1.5511725781605277" />
-      <entry key="M10" value="2.1423534217844544" />
-      <entry key="M15" value="2.585826402639703" />
-      <entry key="M30" value="3.527962877788873" />
-      <entry key="H1" value="4.45048654669269" />
-      <entry key="H2" value="5.12253495665007" />
-      <entry key="H4" value="5.531698849896117" />
-      <entry key="D1" value="5.917463362462102" />
-      <entry key="W1" value="5.988093855586658" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0000000000000273" />
+      <entry key="S2" value="1.000406664439782" />
+      <entry key="S5" value="1.0469182188795785" />
+      <entry key="S10" value="1.2637502971211703" />
+      <entry key="S30" value="1.9734358085039927" />
+      <entry key="S60" value="2.4222773038923" />
+      <entry key="M2" value="2.871286535591723" />
+      <entry key="M5" value="3.6783578588906147" />
+      <entry key="M10" value="4.486175705542598" />
+      <entry key="M15" value="5.043238693755572" />
+      <entry key="M30" value="6.148801180084085" />
+      <entry key="H1" value="7.208607095623524" />
+      <entry key="H2" value="7.982511012260119" />
+      <entry key="H4" value="8.45586205261392" />
+      <entry key="D1" value="8.903906618349591" />
+      <entry key="W1" value="8.98613315474004" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.7169776240079136" />
-      <entry key="MS500" value="0.9356235000706035" />
-      <entry key="S2" value="0.9928088854073062" />
-      <entry key="S5" value="1.2199890805744655" />
-      <entry key="S10" value="1.6667217541617654" />
-      <entry key="S30" value="2.8054234312791575" />
-      <entry key="S60" value="5.2641979481981735" />
-      <entry key="M2" value="9.476440575730974" />
-      <entry key="M5" value="15.356582834073029" />
-      <entry key="M10" value="19.390777639030425" />
-      <entry key="M15" value="22.14533975459169" />
-      <entry key="M30" value="27.787463369700816" />
-      <entry key="H1" value="33.16181560776189" />
-      <entry key="H2" value="37.01820880153462" />
-      <entry key="H4" value="39.347830051953" />
-      <entry key="D1" value="41.53357041479231" />
-      <entry key="W1" value="41.93274160353005" />
+      <entry key="MS100" value="4.650393683096812E-9" />
+      <entry key="MS500" value="0.02157513505494304" />
+      <entry key="S2" value="0.4522775050717174" />
+      <entry key="S5" value="1.069861868414923" />
+      <entry key="S10" value="1.8365360684479801" />
+      <entry key="S30" value="7.294861639119396" />
+      <entry key="S60" value="21.20447912469408" />
+      <entry key="M2" value="45.4060711850432" />
+      <entry key="M5" value="80.50572852070017" />
+      <entry key="M10" value="100.9983015594831" />
+      <entry key="M15" value="110.39704403048758" />
+      <entry key="M30" value="123.49969019588218" />
+      <entry key="H1" value="133.1426418876293" />
+      <entry key="H2" value="139.38093899656434" />
+      <entry key="H4" value="142.99141810520157" />
+      <entry key="D1" value="146.30165765877217" />
+      <entry key="W1" value="146.8994595200271" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
@@ -116,36 +112,38 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;TestNG.ECommerce.SearchProductList_TC3.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.ECommerce.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.ECommerce.fillForm_TC1.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.ECommerce.toastMessage_TC2.executor&quot;: &quot;Run&quot;,
-    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;F:/SelfStudy/Learn Appium/E-commerce_App&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;onboarding.tips.debug.path&quot;: &quot;E:/Study_Selenium_Pawan/Appium/Ecommerce_App/src/main/java/org/example/Main.java&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;SDKs&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "TestNG.ECommerce.SearchProductList_TC3.executor": "Debug",
+    "TestNG.ECommerce.executor": "Run",
+    "TestNG.ECommerce.fillForm_TC1.executor": "Run",
+    "TestNG.ECommerce.toastMessage_TC2.executor": "Run",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "F:/SelfStudy/Learn Appium/E-commerce_App",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "onboarding.tips.debug.path": "E:/Study_Selenium_Pawan/Appium/Ecommerce_App/src/main/java/org/example/Main.java",
+    "project.structure.last.edited": "SDKs",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.0",
+    "studio.ml.bot.history.legacyLocationsMigrated": "true",
+    "studio.ml.bot.history.migratedSessionIds": "20261209-095407-2ae613c2-fc90-4409-9a35-b7a8eca7b75c,20261209-095407-181e6b9a-78c6-4372-b9f0-439c86e716e8",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
       <recent name="E:\Study_Selenium_Pawan\Appium\Ecommerce_App\src\test\java\com\qa\ecommerce\resource" />
@@ -221,6 +219,19 @@
       </set>
     </attachedChunks>
   </component>
+  <component name="StoredSessionsInfoStore">
+    <option name="sessions">
+      <list>
+        <SessionInfoState>
+          <option name="id" value="20261209-095407-c91a70f0-648a-475b-a53b-8d5f329b3e60" />
+          <option name="lastUpdateTimestamp" value="1796790247480" />
+          <option name="responseMode" value="Chat" />
+          <option name="title" value="New Chat Session" />
+          <option name="user" value="preetamkamat1702@gmail.com" />
+        </SessionInfoState>
+      </list>
+    </option>
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="9f90f43c-c546-4ca2-a1f4-e628568333d0" name="Changes" comment="" />
@@ -277,14 +288,14 @@
           <option name="timeStamp" value="1" />
         </line-breakpoint>
         <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/test/java/com/qa/ecommerce/testcases/ECommerce.java</url>
-          <line>60</line>
-          <option name="timeStamp" value="2" />
-        </line-breakpoint>
-        <line-breakpoint enabled="true" type="java-line">
           <url>file://$PROJECT_DIR$/src/test/java/com/qa/ecommerce/pageobj/android/FormPage.java</url>
           <line>38</line>
           <option name="timeStamp" value="4" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/com/qa/ecommerce/testcases/ECommerce.java</url>
+          <line>60</line>
+          <option name="timeStamp" value="7" />
         </line-breakpoint>
       </breakpoints>
     </breakpoint-manager>
